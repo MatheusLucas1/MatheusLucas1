@@ -2,14 +2,13 @@
 
 ## 🙋 About Me
 
-I'm a Full-Stack web developer trained at [Trybe](https://www.betrybe.com/), a programming school focused on preparing developers for the job market.
+I'm a software engineer with 3 years of experience building and operating event-driven **.NET** microservices on **Azure Kubernetes Service** for a major Brazilian airline's crew and flight operations, at **ScanBrazil Consulting**.
 
-Throughout the course I built projects of increasing difficulty, always aiming for code quality and scalability:
+- **Back end:** REST and CQRS APIs, workers and messaging with Azure Service Bus and IBM MQ, over SQL Server, Oracle, MongoDB and Redis.
+- **Operations:** Azure DevOps CI/CD, Kubernetes autoscaling and right-sizing, Datadog observability and production support.
+- **AI:** custom Claude Code / Codex sub-agents, skills and hooks, and an LLM proof of concept that turns credit-card statement PDFs into structured CSV.
 
-- **Back-end:** layered architecture with the **MSC model (Model-Service-Controller)**, object-oriented programming (OOP) principles, **Sequelize** ORM for data modeling and **TypeScript** for type safety.
-- **Front-end:** organized and responsive user interfaces built with **React** and its ecosystem.
-
-Today I work as a Full-Stack Developer at **ScanBrazil Consulting**, building event-driven **.NET** services (**Azure Service Bus**, **IBM MQ**) over **SQL Server**, **Oracle** and **MongoDB** for airline crew and flight operations, deployed on **Kubernetes** through **Azure DevOps** CI/CD and monitored with **Datadog**.
+Studying Systems Analysis and Development at PUC-PR (expected 2027). Full-stack training at [Trybe](https://www.betrybe.com/) (1,500+ hours).
 
 ## 🌐 Socials
 
@@ -25,7 +24,7 @@ Today I work as a Full-Stack Developer at **ScanBrazil Consulting**, building ev
 
 ### Back-end
 
-![.NET Core / .NET 8](https://img.shields.io/badge/.NET_Core_%2F_.NET_8-%23512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET 6 / 8 / 10](https://img.shields.io/badge/.NET_6_%2F_8_%2F_10-%23512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![ASP.NET Core Web API](https://img.shields.io/badge/ASP.NET_Core_Web_API-%23512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-%236DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-%23005571?style=for-the-badge)
@@ -35,27 +34,32 @@ Today I work as a Full-Stack Developer at **ScanBrazil Consulting**, building ev
 
 ![React](https://img.shields.io/badge/React-%2320232a?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-%23000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-%230769AD?style=for-the-badge&logo=jquery&logoColor=white)
 
 ### Data & Messaging
 
 ![SQL Server](https://img.shields.io/badge/SQL_Server-%23CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-%23F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%234479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-%23DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Entity Framework](https://img.shields.io/badge/Entity_Framework-%23512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![LINQ](https://img.shields.io/badge/LINQ-%23512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Azure Service Bus](https://img.shields.io/badge/Azure_Service_Bus-%230078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![IBM MQ](https://img.shields.io/badge/IBM_MQ-%23052FAD?style=for-the-badge&logo=ibm&logoColor=white)
 
 ### Cloud & DevOps
 
 ![Azure](https://img.shields.io/badge/Azure-%230078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AKS](https://img.shields.io/badge/AKS-%23326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Azure API Management](https://img.shields.io/badge/Azure_API_Management-%230078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-%230078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-%232496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-%23326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Datadog](https://img.shields.io/badge/Datadog-%23632CA6?style=for-the-badge&logo=datadog&logoColor=white)
+
+### AI & Developer Tools
+
+![Claude API](https://img.shields.io/badge/Claude_API-%23D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-%23D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-%23333333?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-%23333333?style=for-the-badge)
 
 ### Testing & Version Control
 
