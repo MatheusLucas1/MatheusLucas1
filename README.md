@@ -2,7 +2,7 @@
 
 ## 🙋 About Me
 
-I'm a software engineer with 3 years of experience building and operating event-driven **.NET** microservices on **Azure Kubernetes Service** for a major Brazilian airline's crew and flight operations, at **ScanBrazil Consulting**.
+I'm a back-end software engineer at **ScanBrazil Consulting**. For the past 3 years I've been building and running event-driven **C# / .NET** microservices on **Azure Kubernetes Service** for a major Brazilian airline. They support crew and flight operations, including crew per-diem payments. I also migrated 8 of the production services from .NET 6/8 to .NET 10.
 
 - **Back end:** REST and CQRS APIs, workers and messaging with Azure Service Bus and IBM MQ, over SQL Server, Oracle, MongoDB and Redis.
 - **Operations:** Azure DevOps CI/CD, Kubernetes autoscaling and right-sizing, Datadog observability and production support.
@@ -68,10 +68,3 @@ Studying Systems Analysis and Development at PUC-PR (expected 2027). Full-stack 
 ![Git](https://img.shields.io/badge/Git-%23F05033?style=for-the-badge&logo=git&logoColor=white)
 
 **Practices:** Agile / Scrum · Microservices · Distributed systems · Event-driven design · Unit testing · Cache-aside · CI/CD · Observability (APM, logs)
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MatheusLucas1&theme=dark&include_all_commits=true&count_private=false)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusLucas1&theme=dark&layout=compact)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=MatheusLucas1&theme=dark)
